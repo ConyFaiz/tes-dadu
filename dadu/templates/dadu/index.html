@@ -1,0 +1,14 @@
+{% extends "dadu/base.html" %}
+{% block content %}
+<form method="post">
+  {% csrf_token %}
+  <label for="jumlah_dadu">Pilih berapa dadu yang ingin kamu lempar (1-3):</label>
+  <select name="jumlah_dadu" id="jumlah_dadu">
+    <option value="1">1 dadu</option>
+    <option value="2">2 dadu</option>
+    <option value="3">3 dadu</option>
+  </select>
+  {% if error %}<p class="error">{{ error }}</p>{% endif %}
+  <button type="submit">Lempar dadu</button>
+</form>
+{% endblock %}

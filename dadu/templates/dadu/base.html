@@ -1,0 +1,21 @@
+<!DOCTYPE html>
+<html lang="id">
+<head>
+  <meta charset="utf-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1">
+  <title>Simulator Dadu</title>
+  <style>
+    body { font-family: sans-serif; max-width: 480px; margin: 40px auto; padding: 0 16px; }
+    h1 { text-align: center; }
+    .box { border: 2px solid #333; border-radius: 8px; padding: 20px; }
+    label, select, input, button { display: block; width: 100%; margin: 6px 0; padding: 8px; box-sizing: border-box; }
+    button, .btn { background: #333; color: #fff; border: 0; border-radius: 4px; cursor: pointer; text-align: center; text-decoration: none; display: block; padding: 10px; }
+    .error { color: #b00; }
+    .ok { color: #070; font-weight: bold; }
+  </style>
+</head>
+<body>
+  <h1>🎲 Permainan Dadu</h1>
+  <div class="box">{% block content %}{% endblock %}</div>
+</body>
+</html>
