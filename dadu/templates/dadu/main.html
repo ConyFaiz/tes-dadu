@@ -1,0 +1,15 @@
+{% extends "dadu/base.html" %}
+{% block content %}
+<p>Anda memilih {{ game.jumlah }} dadu. Anda hanya punya 3 kesempatan untuk menebak.</p>
+
+{% if pesan %}
+  <p class="{% if menang %}ok{% else %}error{% endif %}">{{ pesan }}</p>
+{% endif %}
+
+{% if selesai %}
+  {% include "dadu/_hasil.html" %}
+{% else %}
+  <p><b>Kesempatan ke-{{ kesempatan_ke }}</b></p>
+  {% include "dadu/_form_tebak.html" %}
+{% endif %}
+{% endblock %}
