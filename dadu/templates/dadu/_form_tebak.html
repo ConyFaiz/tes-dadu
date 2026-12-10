@@ -1,0 +1,13 @@
+<form method="post">
+  {% csrf_token %}
+  <label for="jenis">Apakah dadu hasilnya ganjil/genap?</label>
+  <select name="jenis" id="jenis">
+    <option value="ganjil">ganjil</option>
+    <option value="genap">genap</option>
+  </select>
+  {% for i in kolom %}
+    <label for="dadu{{ i }}">Angka dadu {{ i }} (1-6)</label>
+    <input type="number" min="1" max="6" name="dadu{{ i }}" id="dadu{{ i }}" required>
+  {% endfor %}
+  <button type="submit">Tebak</button>
+</form>

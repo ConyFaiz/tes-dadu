@@ -1,0 +1,5 @@
+{% if not menang %}<p class="error">Kesempatan anda habis!</p>{% endif %}
+<p>Nilai dadu: <b>{{ game.jenis }}</b></p>
+<p>Angka dadu: <b>{{ game.dadu|join:", " }}</b></p>
+<p>Total: <b>{{ game.total }}</b></p>
+<a class="btn" href="{% url 'index' %}">Main lagi</a>
